@@ -516,6 +516,23 @@ button:focus-visible,
   color: var(--text-secondary);
 }
 
+.publication-venues .venue-sep {
+  margin: 0 4px;
+  color: var(--text-muted);
+}
+
+.publication-venues .venue-link {
+  color: var(--accent);
+  font-weight: 500;
+  white-space: nowrap;
+  text-decoration: none;
+}
+
+.publication-venues .venue-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
 .publication-venues li + li {
   margin-top: 4px;
 }
