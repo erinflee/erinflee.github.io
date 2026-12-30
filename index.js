@@ -26,10 +26,10 @@ let typewriter = new Typewriter(app, {
 
 typewriter
   .pauseFor(800)
-  .typeString("Data Science student at UC Berkeley")
+  .typeString("Data Science @ UC Berkeley")
   .pauseFor(2500)
   .deleteAll(50)
-  .typeString("interested in machine learning & robotics")
+  .typeString("ML for robotics & world models")
   .pauseFor(2500)
   .deleteAll(50)
   .typeString("beli rater · traveler · waymo rider")
