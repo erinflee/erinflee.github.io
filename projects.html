@@ -72,8 +72,38 @@
     <section class="projects-section">
       <div class="container">
         <div class="projects-grid">
-          <!-- Project: The Morning AI -->
+          <!-- Project: SO-101 Diffusion World Model -->
           <article class="project-card" data-reveal>
+            <div class="project-image-wrapper project-placeholder">
+              <div class="placeholder-text">SO-101 Diffusion World Model</div>
+              <div class="project-overlay">
+                <button class="btn-learn-more" id="open-so101">
+                  Read More
+                </button>
+              </div>
+            </div>
+            <div class="project-body">
+              <div class="project-meta">
+                <span class="in-progress-badge">In Progress</span>
+              </div>
+              <h2 class="project-title">SO-101 Diffusion World Model</h2>
+              <p class="project-description">
+                Building a diffusion world model that predicts how often a robot
+                policy succeeds at pick-and-place without running it on the
+                robot, to be checked against MuJoCo and a real SO-101 arm.
+              </p>
+              <div class="tech-tags">
+                <span class="tech-tag">PyTorch</span>
+                <span class="tech-tag">Diffusion Models</span>
+                <span class="tech-tag">World Models</span>
+                <span class="tech-tag">Robot Learning</span>
+                <span class="tech-tag">MuJoCo</span>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project: The Morning AI -->
+          <article class="project-card" data-reveal data-reveal-delay="1">
             <div class="project-image-wrapper">
               <img
                 src="images/morning_ai.jpg"
@@ -121,7 +151,7 @@
           </article>
 
           <!-- Project: Skincare Recommendation System -->
-          <article class="project-card" data-reveal data-reveal-delay="1">
+          <article class="project-card" data-reveal data-reveal-delay="2">
             <div class="project-image-wrapper">
               <img
                 src="images/skin2care.jpg"
@@ -169,7 +199,7 @@
           </article>
 
           <!-- Project: BERT Contextual Embeddings -->
-          <article class="project-card" data-reveal data-reveal-delay="2">
+          <article class="project-card" data-reveal data-reveal-delay="3">
             <div class="project-image-wrapper">
               <img
                 src="images/layer_tsne.jpg"
@@ -207,7 +237,7 @@
           </article>
 
           <!-- Project: Food Trend Forecaster -->
-          <article class="project-card" data-reveal data-reveal-delay="3">
+          <article class="project-card" data-reveal data-reveal-delay="4">
             <div class="project-image-wrapper project-placeholder">
               <div class="placeholder-text">Food Trend Forecaster</div>
               <div class="project-overlay">
@@ -249,7 +279,7 @@
           </article>
 
           <!-- Project: Arduino PCR COVID-19 Detector -->
-          <article class="project-card" data-reveal data-reveal-delay="4">
+          <article class="project-card" data-reveal data-reveal-delay="5">
             <div class="project-image-wrapper">
               <img
                 src="images/pcr.jpg"
@@ -296,6 +326,40 @@
         </div>
       </div>
     </section>
+
+    <!-- Modal: SO-101 Diffusion World Model -->
+    <div class="modal-overlay" id="modal-so101">
+      <div class="modal-card">
+        <button class="modal-close close-so101" aria-label="Close">
+          <i class="fa-solid fa-xmark"></i>
+        </button>
+        <h3 class="modal-title">SO-101 Diffusion World Model</h3>
+        <div class="modal-tags">
+          <span class="tech-tag">PyTorch</span>
+          <span class="tech-tag">Diffusion Models</span>
+          <span class="tech-tag">World Models</span>
+          <span class="tech-tag">Robot Learning</span>
+          <span class="tech-tag">MuJoCo</span>
+        </div>
+        <p class="modal-text">
+          Testing a robot policy on hardware takes 30 to 60 seconds per episode
+          plus a manual reset, and simulated results can differ sharply from the
+          real arm. The goal of this project is a learned world model that ranks
+          policies by rolling them out in imagination instead.
+          <br /><br />
+          The design encodes camera frames with a frozen DINOv2 encoder, then
+          uses a diffusion model to predict the next latent and joint state from
+          the robot's commanded actions. An eval harness will turn those
+          rollouts into predicted success rates, which I'll compare with MuJoCo
+          across 10 to 20 policies and then with about 150 trials on a low-cost
+          SO-101 arm.
+          <br /><br />
+          So far, I've built a DDPM from scratch in PyTorch, including the
+          forward noising process, noise-prediction training, and reverse
+          sampling.
+        </p>
+      </div>
+    </div>
 
     <!-- Modal: The Morning AI -->
     <div class="modal-overlay" id="modal-morningai">
